@@ -1,0 +1,157 @@
+:root {
+    --color-primary: #FF8C00; /* Naranja oscuro */
+    --color-secondary: #FFA500; /* Naranja */
+    --color-accent: #FFD700;   /* Amarillo dorado */
+    --color-dark: #212529;
+    --color-light: #f8f9fa;
+    --color-white: #FFFFFF;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand .logo {
+    height: 60px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.navbar-brand .logo:hover {
+    transform: scale(1.05);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('imagenes/banner.jfif') no-repeat center center;
+    background-size: cover;
+    padding: 100px 0;
+    color: var(--color-white);
+}
+
+.page-header {
+    background: linear-gradient(rgba(40, 40, 40, 0.6), rgba(40, 40, 40, 0.6)), url('imagenes/banner1.jfif') no-repeat center center;
+    background-size: cover;
+    padding: 80px 0;
+    color: var(--color-white);
+}
+
+.section-title {
+    color: var(--color-dark);
+    margin-bottom: 2rem;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: #e67e00; /* Un poco más oscuro que el primario */
+    border-color: #e67e00;
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+}
+
+.nav-link.active {
+    color: var(--color-primary) !important;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: var(--color-primary) !important;
+}
+
+/* --- Estilos Unificados para Tarjetas --- */
+.card, .testimonial-box, .team-box {
+    border-radius: 15px; /* Bordes redondeados */
+    border: 1px solid #f0f0f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    height: 100%;
+    position: relative; /* Necesario para el pseudo-elemento */
+    z-index: 1;
+}
+
+.card:hover, .testimonial-box:hover, .team-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Efecto de sombra gradiente con pseudo-elemento */
+.card::after, .testimonial-box::after, .team-box::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 15px;
+    background: linear-gradient(45deg, var(--color-accent), var(--color-primary));
+    z-index: -1;
+    filter: blur(15px);
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.card:hover::after, .testimonial-box:hover::after, .team-box:hover::after {
+    opacity: 0.6;
+}
+
+.testimonial-box {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--color-light);
+}
+
+.testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.team-box {
+    overflow: hidden;
+    text-align: center;
+    background-color: var(--color-white);
+}
+
+.team-box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.team-info {
+    padding: 1.5rem;
+}
+
+/* Estilos para páginas legales */
+.legal-page h2 {
+    color: var(--color-primary);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.contact-info a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.map-container iframe {
+    border-radius: 15px;
+}
+
+footer a:hover {
+    color: var(--color-accent) !important;
+}
