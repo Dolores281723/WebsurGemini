@@ -1,0 +1,9 @@
+# Crear archivo _redirects para gestión de URLs
+/home              /              301
+/index.php         /              301
+/contact           /contacto.html 301
+/about             /nosotros.html 301
+/services          /servicios.html 301
+
+# Redirect trailing slash
+/*/                /:splat        301

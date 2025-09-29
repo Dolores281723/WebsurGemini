@@ -1,0 +1,18 @@
+# robots.txt optimizado para Cloudflare Pages
+User-agent: *
+Allow: /
+
+# Bloquear archivos específicos de Cloudflare Pages
+Disallow: /functions/
+Disallow: /_headers
+Disallow: /_redirects
+Disallow: /wrangler.toml
+
+# Permitir recursos para Google
+User-agent: Googlebot
+Allow: /css/
+Allow: /js/
+Allow: /imagenes/
+
+# Sitemap con URL de Cloudflare Pages
+Sitemap: https://websur-studio.pages.dev/sitemap.xml

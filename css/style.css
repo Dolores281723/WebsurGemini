@@ -21,14 +21,14 @@ body {
 }
 
 .hero-section {
-    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('imagenes/banner.jfif') no-repeat center center;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../imagenes/playa.webp') no-repeat center center;
     background-size: cover;
     padding: 100px 0;
     color: var(--color-white);
 }
 
 .page-header {
-    background: linear-gradient(rgba(40, 40, 40, 0.6), rgba(40, 40, 40, 0.6)), url('imagenes/banner1.jfif') no-repeat center center;
+    background: linear-gradient(rgba(40, 40, 40, 0.6), rgba(40, 40, 40, 0.6)), url('../imagenes/playa.webp') no-repeat center center;
     background-size: cover;
     padding: 80px 0;
     color: var(--color-white);
@@ -154,4 +154,20 @@ body {
 
 footer a:hover {
     color: var(--color-accent) !important;
+}
+
+/* Estilos para el Modal de Cookies */
+#cookieConsentModal .modal-dialog {
+    max-width: 500px;
+    margin: 1.75rem auto;
+}
+
+#cookieConsentModal .modal-content {
+    border-radius: 0.5rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#cookieConsentModal .modal-footer {
+    flex-wrap: nowrap;
+    justify-content: space-between;
 }
